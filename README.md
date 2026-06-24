@@ -105,7 +105,7 @@ The dashboard includes:
 
 **Preview:**
 
-![Power BI Dashboard](dashboard_preview.png)
+![Power BI Dashboard](dashboard_preview.jpg)
 
 ---
 
